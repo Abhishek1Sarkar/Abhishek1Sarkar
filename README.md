@@ -46,7 +46,7 @@ Exploring open-source technologies and building toward a local-first, self-hoste
 
 ## Connect
 
-* **LinkedIn:** Abhishek Sarkar
+- LinkedIn: [Abhishek Sarkar](https://ca.linkedin.com/in/abhishek1sarkar)
 * **Location:** Toronto, Ontario, Canada
 
 ---
