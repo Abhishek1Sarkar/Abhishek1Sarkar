@@ -6,7 +6,7 @@ I work at the intersection of digital commerce, technology, product strategy, an
 
 My focus is on building scalable commerce experiences, simplifying complex technology ecosystems, and exploring how AI and automation can transform how products are designed, developed, tested, and delivered.
 
-Currently at Mattel Canada, working across Shopify Plus storefronts, memberships, merchandising, and AI commerce — connecting commerce catalogs with AI assistants and emerging agentic shopping experiences.
+Currently at Mattel Canada, working across Shopify Plus storefronts, merchandising, and AI commerce — connecting commerce catalogs with AI assistants and emerging agentic shopping experiences.
 
 My perspective is shaped by 12+ years in QA and test architecture before moving into product leadership. I understand systems from the inside out: how they behave, where they break, how requirements translate into implementation, and where delivery risks emerge.
 
