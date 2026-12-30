@@ -48,7 +48,3 @@ Exploring open-source technologies and building toward a local-first, self-hoste
 
 - LinkedIn: [Abhishek Sarkar](https://ca.linkedin.com/in/abhishek1sarkar)
 * **Location:** Toronto, Ontario, Canada
-
----
-
-*Product leadership is the direction; craft is the daily practice.*
